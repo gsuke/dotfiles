@@ -1,0 +1,57 @@
+{
+  "agent": {
+    "default_model": {
+      "provider": "openai",
+      "model": "gpt-6-luna",
+      "enable_thinking": true,
+      "effort": "medium",
+    },
+    "thinking_display": "always_expanded",
+    "terminal_init_command": "",
+    "play_sound_when_agent_done": "always",
+    "enable_feedback": false,
+    "model_parameters": [],
+    "sandbox_permissions": {
+      "allow_unsandboxed": true, // Windows開発において、サンドボックスを有効にするとWSLが使われてしまう。
+    },
+  },
+  "agent_buffer_font_size": 20.0,
+  "show_whitespaces": "all",
+  "format_on_save": "on",
+  "indent_guides": {
+    "background_coloring": "indent_aware",
+    "coloring": "indent_aware",
+  },
+  "autosave": {
+    "after_delay": {
+      "milliseconds": 1000,
+    },
+  },
+  "markdown_preview": {
+    "font_family": "Myrica M",
+  },
+  "ui_font_family": "Myrica M",
+  "buffer_font_family": "Myrica M",
+  "cli_default_open_behavior": "new_window",
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false,
+  },
+  "session": {
+    "trust_all_worktrees": true,
+  },
+  "agent_servers": {
+    "codex-acp": {
+      "default_config_options": {
+        "model": "gpt-6-luna",
+      },
+      "favorite_config_option_values": {
+        "model": ["gpt-6-luna"],
+      },
+      "type": "registry",
+    },
+  },
+  "ui_font_size": 20,
+  "buffer_font_size": 24.0,
+  "theme": "Ayu Dark",
+}
