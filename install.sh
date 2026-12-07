@@ -2,6 +2,9 @@
 set -eu
 
 script_dir=$(realpath "$(dirname "$0")")
-ln -snfv "$script_dir/.bashrc" "$HOME/.bashrc"
-ln -snfv "$script_dir/.wezterm.lua" "$HOME/.wezterm.lua"
-ln -snfv "$script_dir/starship.toml" "$HOME/.config/starship.toml"
+config_dir="$HOME/.config"
+mkdir -p "$config_dir"
+
+ln -snfv "$script_dir/home/.bashrc" "$HOME/.bashrc"
+ln -snfv "$script_dir/home/.wezterm.lua" "$HOME/.wezterm.lua"
+ln -snfv "$script_dir/home/starship.toml" "$config_dir/starship.toml"

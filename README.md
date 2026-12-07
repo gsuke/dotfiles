@@ -2,15 +2,15 @@
 
 ## Dependencies
 
-* [Starship](https://starship.rs/)
-  * Arch Linux: `paru -S starship ttf-nerd-fonts-symbols-mono`
-  * Windows: `scoop install starship`
-* [mise](https://mise.jdx.dev/)
-  * Arch Linux: `paru -S mise`
-  * Windows: `scoop install mise`
-* [WezTerm](https://wezterm.org/) - Nightly
-  * Arch Linux: `paru -S wezterm-nightly-bin`
-  * Windows: <https://wezterm.org/install/windows.html> - Nightly Windows (setup.exe)
+- [Starship](https://starship.rs/)
+  - Arch Linux: `paru -S starship ttf-nerd-fonts-symbols-mono`
+  - Windows: `scoop install starship`
+- [mise](https://mise.jdx.dev/)
+  - Arch Linux: `paru -S mise`
+  - Windows: `scoop install mise`
+- [WezTerm](https://wezterm.org/) - Nightly
+  - Arch Linux: `paru -S wezterm-nightly-bin`
+  - Windows: <https://wezterm.org/install/windows.html> - Nightly Windows (setup.exe)
 
 ## Usage
 
@@ -23,4 +23,8 @@ cd dotfiles
 . ~/.bashrc
 ```
 
-Windowsの場合 `gsudo .\install.ps1` (管理者権限が必要)
+Windowsの場合は管理者権限が必要。
+
+```powershell
+gsudo .\install.ps1
+```

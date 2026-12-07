@@ -1,5 +1,12 @@
-#requires –RunAsAdministrator
+#Requires -RunAsAdministrator
 
-New-Item -Force -ItemType SymbolicLink -Path $PROFILE -Target (Get-Item '.\Microsoft.PowerShell_profile.ps1').FullName
-New-Item -Force -ItemType SymbolicLink -Path $HOME\.wezterm.lua -Target (Get-Item '.\.wezterm.lua').FullName
-New-Item -Force -ItemType SymbolicLink -Path $HOME\.config\starship.toml -Target (Get-Item '.\starship.toml').FullName
+$dotfilesHome = Join-Path $PSScriptRoot 'home'
+$configDirectory = Join-Path $HOME '.config'
+$profileDirectory = Split-Path -Parent $PROFILE
+
+New-Item -Force -ItemType Directory -Path $profileDirectory | Out-Null
+New-Item -Force -ItemType Directory -Path $configDirectory | Out-Null
+
+New-Item -Force -ItemType SymbolicLink -Path $PROFILE -Target (Join-Path $dotfilesHome 'Microsoft.PowerShell_profile.ps1')
+New-Item -Force -ItemType SymbolicLink -Path (Join-Path $HOME '.wezterm.lua') -Target (Join-Path $dotfilesHome '.wezterm.lua')
+New-Item -Force -ItemType SymbolicLink -Path (Join-Path $configDirectory 'starship.toml') -Target (Join-Path $dotfilesHome 'starship.toml')
