@@ -12,7 +12,7 @@
   - Arch Linux: `paru -S wezterm-nightly-bin`
   - Windows: <https://wezterm.org/install/windows.html> - Nightly Windows (setup.exe)
 - [Zed](https://zed.dev/)
-  - Linux: `paru -S zed`
+  - Arch Linux: `paru -S zed`
   - Windows: `winget install ZedIndustries.Zed`
 
 ## Usage
