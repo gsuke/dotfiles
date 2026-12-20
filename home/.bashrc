@@ -10,6 +10,7 @@ eval "$(starship init bash)"
 # エイリアス
 alias ll='ls -lahF --group-directories-first'
 alias ..='cd ..'
+alias zed='zeditor' # Arch Linux環境に対応
 
 # パス
 export PATH="$PATH:~/.local/bin"
